@@ -3,7 +3,7 @@ aliases: pnl
 
 ---
 
-**Non-warden setups (Pelican / Pterodactyl / etc.):**
+**Non-warden panel setups (Pelican / Pterodactyl / etc.):**
 
 1. Allocate/add an extra port in your panel.
 2. In `config.yml`, set `bedrock.port` to that new port.
