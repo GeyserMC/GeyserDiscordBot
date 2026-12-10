@@ -8,3 +8,5 @@ color: failure
 InitialConnection: `100`
 ClientReason: `NetherNetSignalingUnicastDeliveryFailed`
 ProtocolConstant: `CONN_SIGNALING_UNICAST_DELIVERY_FAILED`
+
+Make sure the third-party console method you are using is up to date.
