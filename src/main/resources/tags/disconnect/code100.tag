@@ -9,4 +9,6 @@ InitialConnection: `100`
 ClientReason: `NetherNetSignalingUnicastDeliveryFailed`
 ProtocolConstant: `CONN_SIGNALING_UNICAST_DELIVERY_FAILED`
 
-Make sure the third-party console method you are using is up to date.
+Make sure the third-party console connection method you are using is updated to support the latest Minecraft: Bedrock Edition version.
+
+If it doesn't, wait for an update or switch to a different third-party console connection method that does.

@@ -9,4 +9,8 @@ InitialConnection: `115`
 ClientReason: `NetherNetClientSignalingError`
 ProtocolConstant: `CONN_CLIENT_SIGNALING_ERROR`
 
-With the 26.70 update, consoles can no longer connect to HTTP signaling servers. Please configure the signaling server to use HTTPS instead.
+With the Bedrock 26.70 update, consoles can no longer connect to HTTP signaling servers.
+
+If you are self-hosting the Geyser server, please see this wiki page: https://geysermc.org/wiki/geyser/nethernet-https/
+
+If you are using a server hosting provider, contact your server hosting provider's support team and ask how you can use HTTPS.
