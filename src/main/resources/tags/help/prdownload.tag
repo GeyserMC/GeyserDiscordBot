@@ -1,4 +1,5 @@
 type: text
+aliases: prdl
 image: https://raw.githubusercontent.com/GeyserMC/GeyserDiscordBot/master/src/main/resources/assets/pr_download.png
 
 ---
