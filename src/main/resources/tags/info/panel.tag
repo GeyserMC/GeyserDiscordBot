@@ -1,4 +1,4 @@
-type: embed
+type: text
 aliases: pnl
 
 ---
